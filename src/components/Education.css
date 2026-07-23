@@ -1,0 +1,108 @@
+.edu-grid {
+  display: grid;
+  grid-template-columns: 1.3fr 1fr;
+  gap: 60px;
+}
+@media (max-width: 860px) {
+  .edu-grid {
+    grid-template-columns: 1fr;
+    gap: 48px;
+  }
+}
+
+.edu-col-title {
+  font-family: var(--font-mono);
+  font-size: 13px;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--text-mute);
+  margin-bottom: 24px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid var(--line);
+}
+
+.edu-item {
+  padding-bottom: 24px;
+  margin-bottom: 24px;
+  border-bottom: 1px solid var(--line);
+}
+.edu-item:last-child {
+  border-bottom: none;
+  margin-bottom: 0;
+  padding-bottom: 0;
+}
+
+.edu-item-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 6px;
+}
+.edu-school {
+  font-family: var(--font-display);
+  font-size: 18px;
+  font-weight: 600;
+}
+.edu-dates {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  color: var(--text-mute);
+}
+.edu-degree {
+  color: var(--text-dim);
+  font-size: 14.5px;
+  margin-bottom: 4px;
+}
+.edu-loc {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  color: var(--text-mute);
+}
+
+.cert-list {
+  list-style: none;
+  color: var(--text-dim);
+  font-size: 15px;
+}
+.cert-list li {
+  padding: 14px 0;
+  border-bottom: 1px solid var(--line);
+}
+.cert-list li:last-child {
+  border-bottom: none;
+}
+.cert-org {
+  color: var(--text);
+  font-weight: 600;
+}
+
+.lang-row {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+.lang-item {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  font-family: var(--font-mono);
+  font-size: 13px;
+  color: var(--text-dim);
+}
+.lang-bar {
+  height: 5px;
+  background: var(--surface-2);
+  border-radius: 3px;
+  overflow: hidden;
+}
+.lang-fill {
+  height: 100%;
+  background: var(--green);
+  border-radius: 3px;
+}
+.lang-level {
+  color: var(--text-mute);
+  margin-left: 6px;
+}

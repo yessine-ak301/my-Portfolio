@@ -1,0 +1,102 @@
+.projects-section {
+  background: var(--bg-raised);
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+}
+
+.proj-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+@media (max-width: 780px) {
+  .proj-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.proj-card {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 9px;
+  padding: 28px;
+  display: flex;
+  flex-direction: column;
+  transition: border-color 0.2s ease, transform 0.2s ease;
+}
+.proj-card:hover {
+  border-color: var(--orange-dim);
+  transform: translateY(-3px);
+}
+
+.proj-card-feat {
+  grid-column: 1 / -1;
+  background: linear-gradient(160deg, var(--surface), var(--surface-2));
+}
+
+.proj-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.proj-tag-pill {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--orange);
+  background: rgba(255, 107, 53, 0.1);
+  border: 1px solid rgba(255, 107, 53, 0.3);
+  padding: 4px 10px;
+  border-radius: 20px;
+}
+.proj-status {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: var(--text-mute);
+}
+
+.proj-title {
+  font-size: 22px;
+  margin-bottom: 10px;
+}
+.proj-desc {
+  color: var(--text-dim);
+  font-size: 15px;
+  margin-bottom: 16px;
+}
+.proj-points {
+  list-style: none;
+  color: var(--text-dim);
+  font-size: 14.5px;
+  margin-bottom: 18px;
+}
+.proj-points li {
+  position: relative;
+  padding-left: 18px;
+  margin-bottom: 7px;
+}
+.proj-points li::before {
+  content: "→";
+  position: absolute;
+  left: 0;
+  color: var(--green);
+}
+.proj-stack {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: auto;
+}
+.proj-stack span {
+  font-family: var(--font-mono);
+  font-size: 11.5px;
+  color: var(--text-dim);
+  background: var(--bg-raised);
+  border: 1px solid var(--line);
+  padding: 4px 10px;
+  border-radius: 4px;
+}
