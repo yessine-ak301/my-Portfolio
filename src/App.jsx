@@ -15,6 +15,8 @@ import "./components/Projects.css";
 import "./components/Education.css";
 import "./components/Contact.css";
 import "./components/Footer.css";
+import Expertise from "./components/Expertise";
+import Skills from "./components/Skills";
 
 function App() {
   return (
@@ -22,6 +24,8 @@ function App() {
       <Nav />
       <main>
         <Hero />
+        <Expertise />
+        <Skills />
         <Stack />
         <Experience />
         <Projects />

@@ -6,7 +6,7 @@ export default function Education() {
       <div className="wrap">
         <div className="eyebrow">background</div>
         <h2 className="section-title">
-          Education &amp; certificates<span className="idx">// 2013 — 2024</span>
+          Education &amp; certificates<span className="idx"></span>
         </h2>
 
         <div className="edu-grid">

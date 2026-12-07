@@ -7,7 +7,7 @@ export default function Stack() {
         <div className="eyebrow">architecture</div>
         <h2 className="section-title">
           How the pieces talk to each other
-          <span className="idx">// gateway pattern</span>
+          <span className="idx"></span>
         </h2>
         <p className="stack-intro">
           This is roughly how I structure real systems in production: a gateway routes

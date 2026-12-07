@@ -8,12 +8,12 @@ export const profile = {
   name: "Med Yessine Akaichi",
   firstName: "Yessine",
   role: "Full Stack Engineer",
-  roleSub: "Microservices & Cloud",
+  roleSub: "Automation & Web Scraping",
   tagline:
-    "I design and ship backend systems that don't fall over - NestJS microservices talking through RabbitMQ, Redis doing the heavy lifting, deployed on AWS ECS with pipelines that actually deploy on push.",
-  location: "Based in Tunis, TN",
+    "I build scalable web applications, reliable APIs, and automation solutions that help businesses save time and simplify complex processes. My expertise includes full-stack development, web scraping, data extraction, microservices, and cloud deployment.",
+  location: "Based in Tunisia",
   remote: "Remote · USA client",
-  availability: "Open to new roles",
+  availability: "Open to new roles & freelance projects",
   email: "yessineakaichi09@gmail.com",
   phone: "+216 54 267 101",
   phoneHref: "+21654267101",
@@ -23,6 +23,106 @@ export const profile = {
   githubHref: "https://github.com/yessine-ak301",
   resumeFile: "/Yessine_akaichi-EN.pdf", // drop your PDF in /public with this name
 };
+
+export const expertise = [
+  {
+    number: "01",
+    title: "Full-Stack Development",
+    description:
+      "Building modern, responsive web applications with clean architecture and a focus on performance and user experience.",
+    technologies: ["React", "Angular", "Node.js", "NestJS"],
+  },
+  {
+    number: "02",
+    title: "Web Scraping & Data Extraction",
+    description:
+      "Developing automated solutions to collect, process, and transform web data into structured, usable information.",
+    technologies: ["Playwright", "TypeScript", "Node.js"],
+  },
+  {
+    number: "03",
+    title: "Automation",
+    description:
+      "Automating repetitive tasks and browser workflows to reduce manual effort and improve efficiency.",
+    technologies: ["Playwright", "JavaScript", "REST APIs"],
+  },
+  {
+    number: "04",
+    title: "Backend & API Development",
+    description:
+      "Designing reliable APIs, authentication systems, and scalable microservices that work together seamlessly.",
+    technologies: ["NestJS", "Redis", "RabbitMQ", "JWT"],
+  },
+  {
+    number: "05",
+    title: "Cloud & DevOps",
+    description:
+      "Containerizing applications, automating deployments, and managing cloud-based infrastructure.",
+    technologies: ["Docker", "AWS ECS", "GitLab CI/CD"],
+  },
+  {
+    number: "06",
+    title: "Software Integration",
+    description:
+      "Connecting applications and external APIs to create efficient and reliable software solutions.",
+    technologies: ["REST APIs", "JSON", "TypeScript"],
+  },
+];
+
+export const skills = [
+  {
+    icon: "terminal",
+    title: "Programming Languages",
+    technologies: ["JavaScript", "TypeScript", "Python", "Java", "PHP", "SQL"],
+  },
+  {
+    icon: "monitor",
+    title: "Frontend Development",
+    technologies: ["React", "Angular", "Redux", "HTML5", "CSS3", "Bootstrap"],
+  },
+  {
+    icon: "server",
+    title: "Backend Development",
+    technologies: [
+      "Node.js",
+      "NestJS",
+      "Express.js",
+      "Spring Boot",
+      "REST APIs",
+      "Microservices",
+    ],
+  },
+  {
+    icon: "bot",
+    title: "Automation & Web Scraping",
+    technologies: [
+      "Playwright",
+      "Browser Automation",
+      "Data Extraction",
+      "Data Processing",
+      "API Integration",
+    ],
+  },
+  {
+    icon: "database",
+    title: "Databases & Messaging",
+    technologies: ["MongoDB", "MySQL", "Redis", "RabbitMQ"],
+  },
+  {
+    icon: "cloud",
+    title: "Cloud & DevOps",
+    technologies: [
+      "AWS ECS",
+      "Docker",
+      "GitLab CI/CD",
+      "Jenkins",
+      "Linux",
+      "SonarQube",
+      "Grafana",
+      "Git",
+    ],
+  },
+];
 
 export const stackCards = [
   {
@@ -62,7 +162,18 @@ export const experience = [
       "Managed CI/CD deployment to AWS ECS through GitLab pipelines.",
       "Built dynamic ReactJS interfaces for real-time data visualization.",
     ],
-    tags: ["NestJS", "TypeScript", "ReactJS", "Playwright", "Redis", "Docker", "AWS ECS", "GitLab", "MongoDB", "RabbitMQ"],
+    tags: [
+      "NestJS",
+      "TypeScript",
+      "ReactJS",
+      "Playwright",
+      "Redis",
+      "Docker",
+      "AWS ECS",
+      "GitLab",
+      "MongoDB",
+      "RabbitMQ",
+    ],
   },
   {
     company: "ITGust Startup",
@@ -75,7 +186,16 @@ export const experience = [
       "Implemented AI-based CV filtering and integrated third-party APIs.",
       "Worked with Redux in a Scrum team, covering testing and API integration.",
     ],
-    tags: ["NestJS", "Express", "ReactJS", "Redux", "MongoDB", "Bootstrap", "Python", "Flask"],
+    tags: [
+      "NestJS",
+      "Express",
+      "ReactJS",
+      "Redux",
+      "MongoDB",
+      "Bootstrap",
+      "Python",
+      "Flask",
+    ],
   },
   {
     company: "EBuild Startup",
@@ -124,7 +244,7 @@ export const projects = [
     tag: "devops",
     title: "CI/CD Pipeline Implementation",
     description:
-      "End-to-end pipeline covering build, quality gates, and artifact storage — the foundation I still build on today.",
+      "End-to-end pipeline covering build, quality gates, and artifact storage - the foundation I still build on today.",
     stack: ["Docker", "Jenkins", "SonarQube", "Nexus", "Grafana"],
   },
   {
@@ -176,5 +296,5 @@ export const languages = [
   { name: "Arabic", level: "native", percent: 100 },
   { name: "English", level: "B2", percent: 70 },
   { name: "French", level: "B2", percent: 65 },
-  { name: "Deutsch", level: "B2", percent: 60 },
+  { name: "Deutsch", level: "B1", percent: 55 },
 ];

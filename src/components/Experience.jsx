@@ -1,4 +1,5 @@
 import { experience } from "../data/content";
+import "./Expertise.css";
 
 export default function Experience() {
   return (
@@ -6,7 +7,7 @@ export default function Experience() {
       <div className="wrap">
         <div className="eyebrow">work log</div>
         <h2 className="section-title">
-          Experience<span className="idx">// 2020 — present</span>
+          Experience<span className="idx"></span>
         </h2>
 
         <div className="timeline">

@@ -4,13 +4,14 @@ export default function Projects() {
   return (
     <section id="projects" className="projects-section">
       <div className="wrap">
-        <div className="eyebrow">selected builds</div>
-        <h2 className="section-title">
-          Projects<span className="idx">// academic &amp; capstone work</span>
-        </h2>
-        <p className="stack-intro">
-          A mix of the capstone project from my engineering degree and earlier academic
-          work - spanning full-stack apps, AI-assisted features, and DevOps pipelines.
+        <div className="eyebrow">selected work</div>
+
+        <h2 className="projects-title">Featured Projects</h2>
+
+        <p className="projects-intro">
+          From developing web applications to automating complex workflows,
+          these projects reflect what I enjoy building and how I solve technical
+          challenges.
         </p>
 
         <div className="proj-grid">

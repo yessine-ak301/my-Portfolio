@@ -40,7 +40,9 @@
   border: 1px solid var(--line);
   border-radius: 8px;
   padding: 18px 20px;
-  transition: border-color 0.2s ease, transform 0.2s ease;
+  transition:
+    border-color 0.2s ease,
+    transform 0.2s ease;
 }
 .contact-link:hover {
   border-color: var(--orange);
