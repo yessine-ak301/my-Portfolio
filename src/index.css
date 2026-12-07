@@ -83,23 +83,55 @@ button {
   font-family: var(--font-mono);
 }
 
-.wrap {
+/* .wrap {
   max-width: 1180px;
   margin: 0 auto;
   padding: 0 32px;
+} */
+
+.wrap {
+  width: 100%;
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 0 clamp(20px, 4vw, 64px);
 }
 
-section {
+/* section {
   padding: 120px 0;
   position: relative;
-}
+} */
 
+section {
+  padding: clamp(60px, 8vw, 120px) 0;
+  position: relative;
+}
+/* 
 @media (max-width: 700px) {
   section {
     padding: 72px 0;
   }
   .wrap {
     padding: 0 20px;
+  }
+} */
+
+@media (max-width: 768px) {
+  section {
+    padding: 60px 0;
+  }
+
+  .wrap {
+    padding: 0 20px;
+  }
+}
+
+@media (max-width: 480px) {
+  section {
+    padding: 48px 0;
+  }
+
+  .wrap {
+    padding: 0 16px;
   }
 }
 
